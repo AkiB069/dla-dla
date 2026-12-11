@@ -4,8 +4,8 @@ import numpy as np
 import plotly.express as px
 import plotly.graph_objects as go
 
-st.set_page_config(page_title="ILO Survey Analytics Dashboard (20 Charts)", layout="wide")
-st.title("📊 Ultimate ILO Survey Dashboard - 20 Dynamic Charts")
+st.set_page_config(page_title="ILO Survey Analytics Dashboard", layout="wide")
+st.title("📊 Ultimate ILO Survey Dashboard")
 
 import os
 import pandas as pd
