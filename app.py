@@ -7,7 +7,17 @@ import plotly.graph_objects as go
 st.set_page_config(page_title="ILO Survey Analytics Dashboard (20 Charts)", layout="wide")
 st.title("📊 Ultimate ILO Survey Dashboard - 20 Dynamic Charts")
 
-file_path = '/content/drive/MyDrive/Aaaaaaaa/API_ILO_country_YU (1).csv'
+import os
+import pandas as pd
+
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+
+file_path = os.path.join(
+    BASE_DIR,
+    "API_ILO_country_YU (1).csv"
+)
+
+df = pd.read_csv(file_path)
 
 @st.cache_data
 def load_and_preprocess():
